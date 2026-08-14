@@ -70,7 +70,7 @@ Isso funciona para um ingresso de R$ 100,00 apenas por coincidência, pois R$ 10
 
 O correto seria calcular 10% do valor do ingresso, utilizando:
 
-valor_final = valor_base * 0.90
+valor_final = valor_base * 0.10
 
 Assim, o desconto funciona corretamente para diferentes valores.
 
